@@ -1,6 +1,6 @@
 This is the authentication backend list and its **provider name**.
 
-All backends are prefixed with `social_core.backends` and added to Django’s `AUTHENTICATION_BACKENDS` settings.
+All backends are prefixed with `social_core.backends` and added to Django’s `AUTHENTICATION_BACKENDS` setting.
 
 ```py
 AUTHENTICATION_BACKENDS = [
